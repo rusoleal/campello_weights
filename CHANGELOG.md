@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.1.0] - Unreleased
+## [0.1.0] - 2027-01-01
 
 First version, with the readers taken out of campello_llm 0.3.0:
 - safetensors and GGUF readers behind one `WeightsFile` interface.

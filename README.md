@@ -32,7 +32,7 @@ const TensorInfo *w = file->find("encoder.weight"); // nullptr if there's none
 include(FetchContent)
 FetchContent_Declare(campello_weights
     GIT_REPOSITORY https://github.com/rusoleal/campello_weights.git
-    GIT_TAG main) # pin a release tag once there is one
+    GIT_TAG v0.1.0)
 FetchContent_MakeAvailable(campello_weights)
 target_link_libraries(app campello_weights::campello_weights)
 ```
